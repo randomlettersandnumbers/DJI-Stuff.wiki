@@ -1,0 +1,48 @@
+The page explains commonly used shortcuts, abbreviations and code names.
+
+## DUML
+Dji Universal Markup Language. An improper name for serial communication format used in DJI products.
+It is neither based on markups nor it is a language.
+
+## DUPC
+Dji Universal Packet Container. Proper name for the serial communication format used between internal modules of Dji products.
+
+## P3C
+Short name for DJI Phantom 3 Standard aircraft.
+
+## P3S
+Short name for DJI Phantom 3 Advanced aircraft.
+
+## P3X
+Short name for DJI Phantom 3 Professional aircraft.
+
+## P3XW
+Short name for DJI Phantom 3 4K aircraft.
+
+## WM100
+Code name for Dji Spark aircraft. Also called Mammoth within the code.
+
+## WM220
+Code name for Dji Mavic Pro aircraft.
+
+## WM230
+Code name for Dji Mavic Air aircraft.
+
+## WM300
+Code name for Dji Phantom 3 Pro and Advanced. Also called LitchiS and LitchiX within the Dji code.
+
+## WM330
+Code name for Dji Phantom 4 aircraft. Also called Tomato within the Dji code.
+
+## WM335
+Code name for Dji Phantom 4 Pro 2.0 aircraft.
+
+## WM610
+Code name for Dji Inspire 1 aircraft. Also called Orange within the Dji code.
+Used for Dji Osmo gimbal with X3 camera too?
+
+## WM610_FC550
+Code name for Dji Inspire 1 Pro aircraft (with X5 camera). Used for Dji Osmo gimbal with X5 camera too?
+
+## MG-1S
+Short name for Dji Agras MG-1S, an agricultural drone.
